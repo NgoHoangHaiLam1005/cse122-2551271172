@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #eef2f7;
+    color: #1e293b;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 36px 20px 60px;
+}
+
+/* Khung thẻ form */
+.the-form {
+    width: 660px;
+    max-width: 100%;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+}
+
+/* Đầu thẻ form */
+.the-form header {
+    background: #0f766e;
+    color: #ffffff;
+    padding: 20px 26px;
+}
+
+.the-form header h2 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+.the-form header p {
+    margin-top: 6px;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+form {
+    padding: 22px 26px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Hàng 2 cột */
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.nhom-truong {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nhom-truong label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    font-family: inherit;
+    font-size: 15px;
+    color: #0f172a;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 9px 12px;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+    height: 39px;
+}
+
+textarea {
+    line-height: 1.5;
+    resize: vertical;
+    min-height: 112px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #0f766e;
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+/* Hàng hộp kiểm */
+.dong-dong-y {
+    display: grid;
+    grid-template-columns: 1fr 150px;
+    align-items: center;
+    gap: 16px;
+    margin-top: 2px;
+}
+
+.dong-dong-y input[type="checkbox"] {
+    justify-self: center;
+    width: 17px;
+    height: 17px;
+    accent-color: #1a73e8;
+    cursor: pointer;
+}
+
+.dong-dong-y label {
+    font-size: 15px;
+    line-height: 1.45;
+    color: #334155;
+    cursor: pointer;
+}
+
+/* Hàng nút bấm */
+.hang-nut {
+    display: flex;
+    gap: 12px;
+    margin-top: 4px;
+}
+
+.hang-nut button {
+    font-family: inherit;
+    font-size: 15px;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.nut-gui {
+    background: #0f766e;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.nut-gui:hover {
+    background: #0d6b63;
+}
+
+.nut-nhap-lai {
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+.nut-nhap-lai:hover {
+    background: #d5dde8;
+}
