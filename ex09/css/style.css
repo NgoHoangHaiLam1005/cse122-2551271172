@@ -81,11 +81,13 @@ body {
     text-align: left;
 }
 
-.lien-he svg {
-    width: 14px;
-    height: 14px;
+.lien-he .ico {
+    width: 16px;
     flex: none;
-    opacity: 0.85;
+    text-align: center;
+    font-size: 13px;
+    filter: grayscale(1) brightness(3);
+    opacity: 0.95;
 }
 
 /* Cột nội dung bên phải */
