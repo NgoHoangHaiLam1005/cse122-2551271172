@@ -17,6 +17,7 @@ Trang hiển thị đầy đủ năm, tháng, ngày và thứ trong tuần; tự
 cse122-2551271172/
 ├── ex12/
 │   ├── index.html              # Trang lịch bloc và biểu mẫu tra cứu
+│   ├── README.md               # Tài liệu riêng của bài tập ex12
 │   ├── css/
 │   │   └── style.css           # Giao diện khung lịch, lời chào, biểu mẫu, responsive
 │   ├── js/
@@ -31,6 +32,8 @@ cse122-2551271172/
 ```
 
 ## Bài tập ex12 – Lịch bloc tra cứu
+
+> Tài liệu riêng của bài nằm trong thư mục `ex12`: [ex12/README.md](ex12/README.md).
 
 ### Chức năng
 
