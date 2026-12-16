@@ -20,9 +20,13 @@ ex02/
 ├── css/
 │   └── style.css       # Định dạng giao diện và responsive
 ├── images/
-│   └── greatwall.jpg   # Ảnh Vạn Lý Trường Thành
+│   ├── greatwall.jpg   # Ảnh Vạn Lý Trường Thành
+│   ├── ex02-desktop.png # Ảnh chụp giao diện desktop
+│   └── ex02-mobile.png  # Ảnh chụp giao diện màn hình nhỏ
 └── README.md           # Tài liệu mô tả bài tập
 ```
+
+Toàn bộ bài tập (HTML, CSS, hình ảnh, README và ảnh chụp kết quả) được đặt gọn trong thư mục `ex02/`, có thể sao chép hoặc nộp trực tiếp thư mục này.
 
 ## Yêu cầu và cách hiện thực
 
@@ -61,7 +65,7 @@ Trên màn hình nhỏ hơn hoặc bằng 600px, ảnh chuyển thành khối fu
 
 ## Cách chạy
 
-1. Mở trực tiếp file `ex02/index.html` bằng trình duyệt.
+1. Mở trực tiếp file `index.html` trong thư mục `ex02/` bằng trình duyệt.
 2. Hoặc mở thư mục bằng VS Code, cài extension **Live Server**, chuột phải `index.html` → **Open with Live Server**.
 3. Thu nhỏ cửa sổ xuống dưới `600px` để kiểm tra bố cục responsive.
 
@@ -69,11 +73,11 @@ Trên màn hình nhỏ hơn hoặc bằng 600px, ảnh chuyển thành khối fu
 
 ### Giao diện desktop
 
-![Giao diện ex02 trên desktop](../docs/ex02-desktop.png)
+![Giao diện ex02 trên desktop](images/ex02-desktop.png)
 
 ### Giao diện màn hình nhỏ (≤ 600px)
 
-![Giao diện ex02 trên màn hình nhỏ](../docs/ex02-mobile.png)
+![Giao diện ex02 trên màn hình nhỏ](images/ex02-mobile.png)
 
 ## Tác giả
 

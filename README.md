@@ -20,13 +20,12 @@ cse122-2551271172/
 │   ├── css/
 │   │   └── style.css       # Gradient, typography, float ảnh, responsive
 │   ├── images/
-│   │   └── greatwall.jpg   # Ảnh Vạn Lý Trường Thành
+│   │   ├── greatwall.jpg   # Ảnh Vạn Lý Trường Thành
+│   │   ├── ex02-desktop.png # Ảnh chụp giao diện desktop
+│   │   └── ex02-mobile.png  # Ảnh chụp giao diện màn hình nhỏ
 │   └── README.md           # Mô tả chi tiết bài tập ex02
 ├── ex03/ … ex11/           # Các bài tập thực hành khác
-├── docs/
-│   ├── ex02-desktop.png    # Ảnh chụp giao diện desktop
-│   └── ex02-mobile.png     # Ảnh chụp giao diện màn hình nhỏ
-└── README.md
+└── README.md               # Giới thiệu repository
 ```
 
 ## Yêu cầu và cách hiện thực (ex02)
@@ -67,11 +66,11 @@ Trong `ex02/css/style.css` có media query `@media (max-width: 600px)`:
 
 ### Giao diện desktop
 
-![Giao diện ex02 trên desktop](docs/ex02-desktop.png)
+![Giao diện ex02 trên desktop](ex02/images/ex02-desktop.png)
 
 ### Giao diện màn hình nhỏ (≤ 600px)
 
-![Giao diện ex02 trên màn hình nhỏ](docs/ex02-mobile.png)
+![Giao diện ex02 trên màn hình nhỏ](ex02/images/ex02-mobile.png)
 
 ## Tác giả
 
