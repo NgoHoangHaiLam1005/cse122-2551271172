@@ -49,3 +49,21 @@ body {
   border-radius: 4px;
   box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
 }
+
+@media (max-width: 600px) {
+  .banner {
+    padding: 22px 20px;
+  }
+
+  .banner h1 {
+    font-size: 22px;
+  }
+
+  .anh-noi {
+    display: block;
+    float: none;
+    width: 100%;
+    height: auto;
+    margin: 0 0 16px 0;
+  }
+}
