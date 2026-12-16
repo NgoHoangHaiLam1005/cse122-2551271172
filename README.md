@@ -19,8 +19,9 @@ cse122-2551271172/
 │   ├── index.html          # Trang Hành trình Trung Hoa
 │   ├── css/
 │   │   └── style.css       # Gradient, typography, float ảnh, responsive
-│   └── images/
-│       └── greatwall.jpg   # Ảnh Vạn Lý Trường Thành
+│   ├── images/
+│   │   └── greatwall.jpg   # Ảnh Vạn Lý Trường Thành
+│   └── README.md           # Mô tả chi tiết bài tập ex02
 ├── ex03/ … ex11/           # Các bài tập thực hành khác
 ├── docs/
 │   ├── ex02-desktop.png    # Ảnh chụp giao diện desktop
@@ -29,6 +30,8 @@ cse122-2551271172/
 ```
 
 ## Yêu cầu và cách hiện thực (ex02)
+
+> Xem tài liệu chi tiết của bài tập tại [ex02/README.md](ex02/README.md).
 
 - Khung nội dung rộng tối đa `820px`, căn giữa, `padding: 28px 36px`, nền `linear-gradient(160deg, #C9A227, #A8861B)` và chữ trắng.
 - Tiêu đề `<h1>` cỡ `26px`, căn giữa, có `text-shadow`; nội dung dùng thẻ `<p>` với `text-align: justify`.
