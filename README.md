@@ -1,6 +1,6 @@
 # CSE122 – Thực hành Thiết kế Web (`cse122-2551271172`)
 
-Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex15`.
+Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex16`.
 
 ## Thông tin sinh viên
 
@@ -26,7 +26,17 @@ cse122-2551271172/
 ├── ex03/ – ex11/           # Các bài thực hành HTML5 & CSS3
 ├── ex12/                   # Bài 12 – Lịch bloc tra cứu (JavaScript)
 ├── ex14/                   # Bài 14 – Kỳ quan thiên nhiên
-└── ex15/                   # Bài 15 – Máy tính bỏ túi (Calculator)
+├── ex15/                   # Bài 15 – Máy tính bỏ túi (Calculator)
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       ├── ex15-desktop.png
+│       └── ex15-mobile.png
+└── ex16/                   # Bài 16 – Danh sách việc cần làm (To-do App)
     ├── index.html
     ├── README.md
     ├── css/
@@ -34,8 +44,8 @@ cse122-2551271172/
     ├── js/
     │   └── script.js
     └── images/
-        ├── ex15-desktop.png
-        └── ex15-mobile.png
+        ├── ex16-desktop.png
+        └── ex16-mobile.png
 ```
 
 ## Hướng dẫn chạy
@@ -53,7 +63,7 @@ cse122-2551271172/
 
 - **HTML5:** thẻ ngữ nghĩa (`<article>`, `<h1>`, `<p>`, `<br>`, `<hr>`, `<form>`, ...), `meta viewport`, `lang="vi"`.
 - **CSS3:** biến CSS (`:root`), Flexbox, Grid, `linear-gradient`, `@media` query responsive.
-- **JavaScript:** thao tác DOM, xử lý sự kiện, kiểm tra dữ liệu và tính toán biểu thức ở các bài tương tác (`ex12`, `ex15`, ...).
+- **JavaScript:** thao tác DOM, xử lý sự kiện, quản lý mảng trạng thái và tính toán biểu thức ở các bài tương tác (`ex12`, `ex15`, `ex16`, ...).
 
 ## Ảnh chụp màn hình kết quả (`ex01`)
 
