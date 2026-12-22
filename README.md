@@ -1,0 +1,56 @@
+# CSE122 – Thực hành Thiết kế Web (`cse122-2551271172`)
+
+Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex14`.
+
+## Thông tin sinh viên
+
+- **Họ và tên:** Ngô Hoàng Hải Lâm
+- **MSSV:** 2551271172
+- **Lớp:** CSE.TLU
+- **GitHub:** [NgoHoangHaiLam1005](https://github.com/NgoHoangHaiLam1005)
+
+## Cấu trúc thư mục
+
+```text
+cse122-2551271172/
+├── README.md
+├── ex01/                   # Bài 1 – Trang thơ "Bốn mùa"
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── ex01-desktop.png
+│       └── ex01-mobile.png
+├── ex02/                   # Bài 2 – Hành trình Trung Hoa
+├── ex03/ – ex11/           # Các bài thực hành HTML5 & CSS3
+├── ex12/                   # Bài 12 – Lịch bloc tra cứu (JavaScript)
+└── ex14/                   # Bài 14 – Kỳ quan thiên nhiên
+```
+
+## Hướng dẫn chạy
+
+1. Clone repository về máy:
+
+   ```bash
+   git clone https://github.com/NgoHoangHaiLam1005/cse122-2551271172.git
+   ```
+
+2. Mở file `index.html` trong thư mục bài tập tương ứng (ví dụ `ex01/index.html`) trực tiếp bằng trình duyệt, hoặc mở bằng **Live Server** trong VS Code.
+3. Thu nhỏ cửa sổ xuống `≤ 600px` để kiểm tra giao diện responsive trên di động.
+
+## Công nghệ sử dụng
+
+- **HTML5:** thẻ ngữ nghĩa (`<article>`, `<h1>`, `<p>`, `<br>`, `<hr>`, `<form>`, ...), `meta viewport`, `lang="vi"`.
+- **CSS3:** biến CSS (`:root`), Flexbox, Grid, `linear-gradient`, `@media` query responsive.
+- **JavaScript:** thao tác DOM, xử lý sự kiện và kiểm tra dữ liệu ở các bài tương tác (`ex12`, ...).
+
+## Ảnh chụp màn hình kết quả (`ex01`)
+
+### Giao diện desktop
+
+![Kết quả Bài 01 trên desktop](ex01/images/ex01-desktop.png)
+
+### Giao diện màn hình nhỏ (≤ 600px)
+
+![Kết quả Bài 01 trên màn hình nhỏ](ex01/images/ex01-mobile.png)
