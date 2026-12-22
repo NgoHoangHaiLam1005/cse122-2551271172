@@ -1,6 +1,6 @@
 # CSE122 – Thực hành Thiết kế Web (`cse122-2551271172`)
 
-Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex16`.
+Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex17`.
 
 ## Thông tin sinh viên
 
@@ -36,16 +36,23 @@ cse122-2551271172/
 │   └── images/
 │       ├── ex15-desktop.png
 │       └── ex15-mobile.png
-└── ex16/                   # Bài 16 – Danh sách việc cần làm (To-do App)
+├── ex16/                   # Bài 16 – Danh sách việc cần làm (To-do App)
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       ├── ex16-desktop.png
+│       └── ex16-mobile.png
+└── ex17/                   # Bài 17 – Biểu mẫu Đăng ký tài khoản (Validation)
     ├── index.html
     ├── README.md
     ├── css/
     │   └── style.css
-    ├── js/
-    │   └── script.js
-    └── images/
-        ├── ex16-desktop.png
-        └── ex16-mobile.png
+    └── js/
+        └── script.js
 ```
 
 ## Hướng dẫn chạy
