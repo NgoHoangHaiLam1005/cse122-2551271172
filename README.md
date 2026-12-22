@@ -1,6 +1,6 @@
 # CSE122 – Thực hành Thiết kế Web (`cse122-2551271172`)
 
-Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex17`.
+Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex18`.
 
 ## Thông tin sinh viên
 
@@ -46,13 +46,22 @@ cse122-2551271172/
 │   └── images/
 │       ├── ex16-desktop.png
 │       └── ex16-mobile.png
-└── ex17/                   # Bài 17 – Biểu mẫu Đăng ký tài khoản (Validation)
+├── ex17/                   # Bài 17 – Biểu mẫu Đăng ký tài khoản (Validation)
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+└── ex18/                   # Bài 18 – Bông điên điển – Món ngon mùa nước nổi
     ├── index.html
     ├── README.md
     ├── css/
     │   └── style.css
-    └── js/
-        └── script.js
+    ├── js/
+    │   └── script.js
+    └── images/
+        └── Diendien.jpg
 ```
 
 ## Hướng dẫn chạy
