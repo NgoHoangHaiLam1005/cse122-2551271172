@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bông điên điển – Món ngon mùa nước nổi</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <article class="bai-viet">
+      <header class="tieu-de">
+        <h1>
+          Bông điên điển
+          <span>Món ngon mùa nước nổi</span>
+        </h1>
+      </header>
+
+      <div class="cot-bai">
+        <div class="noi-dung">
+          <p>
+            Mỗi năm, vào đầu mùa nước nổi, những cây điên điển bên bờ sông,
+            bờ rạch lại xanh tươi trở lại, trổ đầy hoa vàng rực giữa vùng lũ
+            Đồng bằng sông Cửu Long.
+          </p>
+          <p>
+            Trước đây, người dân nghèo dùng bông điên điển nấu cháo cầm cự qua
+            tháng ngày khó khăn. Ngày nay, bông điên điển trở thành món ngon:
+            làm dưa chỉ cần ngâm với giá sống trong nước muối vừa mặn, ba ngày
+            sau là có dĩa dưa chua giòn chấm nước tương ớt.
+          </p>
+        </div>
+
+        <figure class="hinh-anh">
+          <img
+            src="images/Diendien.jpg"
+            alt="Bông điên điển vàng rực mùa nước nổi ở Đồng bằng sông Cửu Long"
+            loading="lazy"
+          >
+          <figcaption>Bông điên điển tươi mùa nước nổi miền Tây</figcaption>
+        </figure>
+      </div>
+
+      <aside class="huong-vi" aria-labelledby="huong-vi-title">
+        <h2 id="huong-vi-title">Hương vị miền Nam</h2>
+        <ul class="danh-sach-dac-san">
+          <li data-mo-ta="Đặc sản trứ danh của Bến Tre: bánh tráng nướng thơm béo nước cốt dừa và bánh phồng xốp giòn tan.">
+            Bánh tráng Mỹ Lồng, bánh phồng Sơn Đốc
+          </li>
+          <li data-mo-ta="Món ngon đậm đà miền sông nước với lươn đồng béo ngậy rim cùng nước cốt dừa thơm lừng.">
+            Dồi lươn rim nước cốt dừa
+          </li>
+          <li data-mo-ta="Biểu tượng ẩm thực miền Tây với nước dùng mắm cá linh, cá sặc đậm vị ăn kèm hải sản và rau đồng.">
+            Bún mắm
+          </li>
+          <li data-mo-ta="Món bún nổi tiếng Sóc Trăng kết hợp hài hòa giữa mắm bò hóc, sả, ngải bún và vị ngọt thanh từ xương.">
+            Bún nước lèo Sóc Trăng
+          </li>
+          <li data-mo-ta="Đặc sản Đồng Tháp nổi bật với vị chua thanh, cay nhẹ, giòn dai được gói lá chuối truyền thống.">
+            Nem lai Vung
+          </li>
+          <li data-mo-ta="Món ăn truyền thống của đồng bào Khmer làm từ nếp mới rang giòn, giã dẹt, thơm dẻo mùi lúa mới.">
+            Cốm dẹp
+          </li>
+          <li data-mo-ta="Giống bưởi da xanh ruột hồng hoặc vàng nổi tiếng ở Đồng Nai, vị ngọt thanh và mọng nước.">
+            Bưởi Tân Triều
+          </li>
+        </ul>
+        <p class="ghi-chu-dac-san" id="ghi-chu-dac-san" aria-live="polite">
+          Nhấn vào từng món đặc sản để xem mô tả ngắn, hoặc nhấn vào ảnh để phóng to.
+        </p>
+      </aside>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh lớn Bông điên điển" hidden>
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Đóng ảnh">&times;</button>
+    <img id="lightbox-img" src="" alt="">
+    <p id="lightbox-caption" class="lightbox-caption"></p>
+  </div>
+</body>
+</html>
