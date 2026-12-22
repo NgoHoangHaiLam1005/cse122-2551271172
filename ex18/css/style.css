@@ -1,0 +1,252 @@
+:root {
+  --color-primary: #E65100;
+  --color-green: #2E7D32;
+  --color-green-bg: #f4fbf4;
+  --color-text: #222222;
+  --color-muted: #555555;
+  --color-bg: #fdfcf9;
+  --color-surface: #ffffff;
+  --radius-md: 8px;
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.bai-viet {
+  background-color: var(--color-surface);
+  padding: 32px 36px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Tiêu đề chính 2 dòng */
+.tieu-de h1 {
+  margin: 0 0 20px;
+  color: var(--color-primary);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.tieu-de h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+  color: var(--color-primary);
+  margin-top: 4px;
+}
+
+/* Khung bài báo 2 cột tỉ lệ 2fr : 1fr */
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 28px;
+}
+
+.cot-bai p {
+  margin: 0 0 16px;
+  text-align: justify;
+}
+
+.cot-bai p:last-child {
+  margin-bottom: 0;
+}
+
+/* Drop Cap chỉ áp dụng cho đoạn văn đầu tiên */
+.cot-bai p:first-of-type::first-letter {
+  color: var(--color-primary);
+  font-size: 3rem;
+  font-weight: 700;
+  float: left;
+  line-height: 0.85;
+  padding-right: 8px;
+  padding-top: 4px;
+}
+
+/* Cột phải: hình ảnh bo góc 8px, responsive */
+.hinh-anh {
+  margin: 0;
+}
+
+.hinh-anh img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  cursor: zoom-in;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hinh-anh img:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.hinh-anh figcaption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--color-muted);
+  text-align: center;
+}
+
+/* Hộp phụ Hương vị miền Nam */
+.huong-vi {
+  border: 2px solid var(--color-green);
+  background-color: var(--color-green-bg);
+  border-radius: var(--radius-md);
+  padding: 18px 24px;
+}
+
+.huong-vi h2 {
+  margin: 0 0 12px;
+  color: var(--color-green);
+  font-size: 1.15rem;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.huong-vi ul {
+  margin: 0;
+  padding-left: 20px;
+  columns: 2;
+  column-gap: 32px;
+}
+
+.huong-vi li {
+  break-inside: avoid;
+  margin-bottom: 6px;
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 2px 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.huong-vi li:hover,
+.huong-vi li.is-active {
+  background-color: rgba(46, 125, 50, 0.12);
+  color: var(--color-green);
+}
+
+.ghi-chu-dac-san {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px dashed rgba(46, 125, 50, 0.35);
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--color-muted);
+}
+
+/* Lightbox xem ảnh lớn */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.82);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.lightbox[hidden] {
+  display: none;
+}
+
+.lightbox img {
+  max-width: min(92vw, 900px);
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+.lightbox-caption {
+  margin: 12px 0 0;
+  color: #f5f5f5;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 22px;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 2.2rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 4px 10px;
+}
+
+.lightbox-close:hover {
+  color: #ffcc80;
+}
+
+/* Responsive cho màn hình điện thoại (<= 600px) */
+@media (max-width: 600px) {
+  body {
+    padding: 16px 12px;
+  }
+
+  .bai-viet {
+    padding: 20px 18px;
+  }
+
+  .tieu-de h1 {
+    font-size: 26px;
+  }
+
+  .cot-bai {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+
+  .hinh-anh img {
+    display: block;
+    float: none;
+    width: 100%;
+    height: auto;
+    margin: 0 0 8px 0;
+  }
+
+  .cot-bai p {
+    text-align: left;
+  }
+
+  .huong-vi {
+    padding: 16px 18px;
+  }
+
+  .huong-vi ul {
+    columns: 1;
+  }
+}
