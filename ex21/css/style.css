@@ -1,0 +1,300 @@
+:root {
+  --red-primary: #C62828;
+  --red-dark: #8E0000;
+  --yellow-bar: #FFE082;
+  --text-dark: #212121;
+  --text-muted: #424242;
+  --border-light: #E0E0E0;
+  --bg-page: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===== Bố cục CSS Grid 4 vùng (thay thế frameset) ===== */
+.portal-grid {
+  display: grid;
+  grid-template-columns: 200px 1fr 200px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu   main   qc";
+  min-height: 100vh;
+  max-width: 1280px;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+}
+
+/* ===== 1. Vùng Banner ===== */
+.banner {
+  grid-area: banner;
+  background-color: var(--red-primary);
+  background-image:
+    linear-gradient(90deg, rgba(198, 40, 40, 0.85), rgba(142, 0, 0, 0.72)),
+    url("../images/Nen_banner.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+}
+
+.banner-logo {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.banner-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== 2. Vùng Menu dọc bên trái ===== */
+.menu {
+  grid-area: menu;
+  background: linear-gradient(180deg, var(--red-primary) 0%, var(--red-dark) 100%);
+  padding: 12px 0;
+}
+
+.menu-list {
+  list-style: none;
+}
+
+.menu-link {
+  display: block;
+  padding: 14px 20px;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 0.95rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  transition: background-color 0.2s ease, padding-left 0.2s ease;
+}
+
+.menu-link:hover,
+.menu-link:focus-visible,
+.menu-link.active {
+  background-color: rgba(255, 255, 255, 0.14);
+  padding-left: 24px;
+}
+
+/* ===== 3. Vùng nội dung chính ===== */
+.main {
+  grid-area: main;
+  padding: 28px 32px;
+  background-color: #FFFFFF;
+}
+
+.main-title {
+  color: var(--red-primary);
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.topic-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  list-style: none;
+  background-color: var(--yellow-bar);
+  border-radius: 8px;
+  padding: 12px 20px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+}
+
+.topic-bar li::before {
+  content: "• ";
+  color: var(--text-dark);
+  margin-right: 4px;
+}
+
+.exercise-card {
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 28px 24px;
+  background-color: #FFFFFF;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.card-intro {
+  font-size: 0.98rem;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.card-preview {
+  text-align: center;
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--text-dark);
+  padding: 8px 0;
+}
+
+/* ===== 4. Vùng quảng cáo bên phải ===== */
+.qc {
+  grid-area: qc;
+  padding: 20px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: #FFFFFF;
+}
+
+.ad-item {
+  display: block;
+  border: 1px solid var(--border-light);
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ad-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.ad-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===== Responsive: Tablet & Mobile (gộp về 1 cột) ===== */
+@media (max-width: 768px) {
+  .portal-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .banner {
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  .banner-logo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .banner-title {
+    font-size: 1.3rem;
+  }
+
+  .menu {
+    padding: 0;
+  }
+
+  .menu-list {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .menu-list li {
+    flex: 1 1 50%;
+  }
+
+  .menu-link {
+    padding: 12px 14px;
+    font-size: 0.9rem;
+    text-align: center;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  .menu-link:hover,
+  .menu-link:focus-visible,
+  .menu-link.active {
+    padding-left: 14px;
+  }
+
+  .main {
+    padding: 20px 16px;
+  }
+
+  .qc {
+    flex-direction: row;
+    justify-content: center;
+    padding: 16px;
+  }
+
+  .ad-item {
+    flex: 1 1 50%;
+    max-width: 240px;
+  }
+}
+
+@media (max-width: 600px) {
+  .banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 16px 12px;
+  }
+
+  .banner-title {
+    font-size: 1.15rem;
+  }
+
+  .menu-list li {
+    flex: 1 1 100%;
+  }
+
+  .menu-link {
+    text-align: left;
+    border-right: none;
+  }
+
+  .main-title {
+    font-size: 1.35rem;
+  }
+
+  .topic-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 12px 14px;
+  }
+
+  .exercise-card {
+    padding: 18px 14px;
+  }
+
+  .qc {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .ad-item {
+    width: 100%;
+    max-width: 280px;
+  }
+}
