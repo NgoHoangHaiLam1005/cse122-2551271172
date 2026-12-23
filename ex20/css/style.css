@@ -1,0 +1,257 @@
+:root {
+  --nen-trang: #0b0f13;
+  --nen-khung: #1c2226;
+  --nen-nut: #232b31;
+  --vien-nut: #343f47;
+  --mau-chu: #e6edf3;
+  --mau-active: #0d6efd;
+  --mau-active-hover: #0b5ed7;
+  --vang-1: #fff3b0;
+  --vang-2: #f5c451;
+  --vang-3: #d49b27;
+  --vang-4: #a67213;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 18px;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background-color: var(--nen-trang);
+  color: var(--mau-chu);
+}
+
+.svg-filters {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.trang-chinh {
+  width: 100%;
+  max-width: 780px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.khung-anh {
+  width: 100%;
+  max-width: 440px;
+  background-color: var(--nen-khung);
+  border-radius: 12px;
+  padding: 28px 28px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.khung-hinh-anh {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  overflow: visible;
+  padding: 6px;
+}
+
+.anh-hieu-ung {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+  filter: none;
+  transform: none;
+  transition:
+    filter 0.45s ease,
+    transform 0.45s ease,
+    opacity 0.45s ease;
+}
+
+.chu-nghe-thuat {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 1.25;
+  letter-spacing: 0.6px;
+  text-align: center;
+  background: linear-gradient(
+    90deg,
+    var(--vang-4) 0%,
+    var(--vang-2) 30%,
+    var(--vang-1) 50%,
+    var(--vang-2) 72%,
+    var(--vang-3) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.45));
+}
+
+/* Thanh 13 nút điều khiển hiệu ứng */
+.thanh-nut {
+  width: 100%;
+  max-width: 720px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.nut-hieu-ung {
+  appearance: none;
+  background-color: var(--nen-nut);
+  color: var(--mau-chu);
+  border: 1px solid var(--vien-nut);
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.15s ease,
+    box-shadow 0.2s ease;
+}
+
+.nut-hieu-ung:hover {
+  background-color: #2d3740;
+  border-color: #4b5a66;
+  transform: translateY(-1px);
+}
+
+.nut-hieu-ung:focus-visible {
+  outline: 2px solid #6ea8fe;
+  outline-offset: 2px;
+}
+
+.nut-hieu-ung.active {
+  background-color: var(--mau-active);
+  border-color: var(--mau-active);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(13, 110, 253, 0.45);
+}
+
+.nut-hieu-ung.active:hover {
+  background-color: var(--mau-active-hover);
+  border-color: var(--mau-active-hover);
+}
+
+/* 13 hiệu ứng ảnh nâng cấp từ IE Filter sang CSS3 Filter & Transform */
+.eff-gray {
+  filter: grayscale(1);
+}
+
+.eff-xray {
+  filter: grayscale(1) invert(1) contrast(1.25);
+}
+
+.eff-invert {
+  filter: invert(1);
+}
+
+.eff-fliph {
+  transform: scaleX(-1);
+}
+
+.eff-flipv {
+  transform: scaleY(-1);
+}
+
+.eff-glow {
+  filter:
+    drop-shadow(0 0 12px #ffd54f)
+    drop-shadow(0 0 24px rgba(255, 111, 0, 0.85))
+    brightness(1.1);
+}
+
+.eff-shadow {
+  filter: drop-shadow(6px 8px 8px rgba(0, 0, 0, 0.85));
+}
+
+.eff-bold-shadow {
+  filter:
+    drop-shadow(10px 10px 0 rgba(0, 0, 0, 0.92))
+    drop-shadow(14px 14px 12px rgba(0, 0, 0, 0.65));
+}
+
+.eff-dropshadow {
+  filter:
+    drop-shadow(6px 6px 6px rgba(13, 110, 253, 0.78))
+    drop-shadow(10px 10px 16px rgba(0, 0, 0, 0.7));
+}
+
+.eff-blur {
+  filter: blur(4px);
+}
+
+.eff-wave {
+  filter: url(#song);
+}
+
+.eff-mask {
+  -webkit-mask-image: radial-gradient(circle, #000 50%, transparent 98%);
+  mask-image: radial-gradient(circle, #000 50%, transparent 98%);
+  filter: contrast(1.15);
+}
+
+.eff-alpha {
+  filter: opacity(0.45);
+}
+
+/* Responsive cho màn hình nhỏ */
+@media (max-width: 600px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .trang-chinh {
+    gap: 20px;
+  }
+
+  .khung-anh {
+    padding: 20px 16px 18px;
+    gap: 14px;
+  }
+
+  .anh-hieu-ung {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .chu-nghe-thuat {
+    font-size: 26px;
+  }
+
+  .thanh-nut {
+    gap: 8px;
+  }
+
+  .nut-hieu-ung {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}
