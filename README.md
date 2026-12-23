@@ -1,6 +1,6 @@
 ﻿# CSE122 – Thực hành Thiết kế Web (`cse122-2551271172`)
 
-Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex21`.
+Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex22`.
 
 ## Thông tin sinh viên
 
@@ -78,16 +78,23 @@ cse122-2551271172/
 │   │   └── script.js
 │   └── images/
 │       └── hoahong.gif
-└── ex21/                   # Bài 21 – Bố cục cổng thông tin 4 vùng với CSS Grid Areas
+├── ex21/                   # Bài 21 – Bố cục cổng thông tin 4 vùng với CSS Grid Areas
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── LogoTT.gif
+│       ├── Nen_banner.jpg
+│       ├── Qcao01.gif
+│       └── Qcao02.gif
+└── ex22/                   # Bài 22 – Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
     ├── index.html
     ├── README.md
     ├── css/
     │   └── style.css
-    └── images/
-        ├── LogoTT.gif
-        ├── Nen_banner.jpg
-        ├── Qcao01.gif
-        └── Qcao02.gif
+    └── js/
+        └── script.js
 ```
 
 ## Hướng dẫn chạy
