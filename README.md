@@ -1,6 +1,6 @@
 ﻿# CSE122 – Thực hành Thiết kế Web (`cse122-2551271172`)
 
-Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex22`.
+Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex23`.
 
 ## Thông tin sinh viên
 
@@ -88,13 +88,25 @@ cse122-2551271172/
 │       ├── Nen_banner.jpg
 │       ├── Qcao01.gif
 │       └── Qcao02.gif
-└── ex22/                   # Bài 22 – Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
+├── ex22/                   # Bài 22 – Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+└── ex23/                   # Bài 23 – Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
     ├── index.html
     ├── README.md
     ├── css/
     │   └── style.css
-    └── js/
-        └── script.js
+    └── images/
+        ├── 1-vinh-ha-long.jpg
+        ├── 2-son-doong.jpg
+        ├── 3-thac-ban-gioc.jpg
+        ├── 4-fansipan.jpg
+        ├── 5-mekong.jpg
+        └── 6-phong-nha.jpg
 ```
 
 ## Hướng dẫn chạy
