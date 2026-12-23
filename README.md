@@ -1,6 +1,6 @@
-# CSE122 – Thực hành Thiết kế Web (`cse122-2551271172`)
+﻿# CSE122 – Thực hành Thiết kế Web (`cse122-2551271172`)
 
-Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex19`.
+Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex20`.
 
 ## Thông tin sinh viên
 
@@ -62,13 +62,22 @@ cse122-2551271172/
 │   │   └── script.js
 │   └── images/
 │       └── Diendien.jpg
-└── ex19/                   # Bài 19 – Mũi Né – Huyền bí và quyến rũ
+├── ex19/                   # Bài 19 – Mũi Né – Huyền bí và quyến rũ
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── muine.jpg
+└── ex20/                   # Bài 20 – Hiệu ứng ảnh CSS3 Filter & Transform
     ├── index.html
     ├── README.md
     ├── css/
     │   └── style.css
+    ├── js/
+    │   └── script.js
     └── images/
-        └── muine.jpg
+        └── hoahong.gif
 ```
 
 ## Hướng dẫn chạy
