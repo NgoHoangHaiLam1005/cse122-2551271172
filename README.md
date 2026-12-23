@@ -1,6 +1,6 @@
 ﻿# CSE122 – Thực hành Thiết kế Web (`cse122-2551271172`)
 
-Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex20`.
+Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex21`.
 
 ## Thông tin sinh viên
 
@@ -69,15 +69,25 @@ cse122-2551271172/
 │   │   └── style.css
 │   └── images/
 │       └── muine.jpg
-└── ex20/                   # Bài 20 – Hiệu ứng ảnh CSS3 Filter & Transform
+├── ex20/                   # Bài 20 – Hiệu ứng ảnh CSS3 Filter & Transform
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       └── hoahong.gif
+└── ex21/                   # Bài 21 – Bố cục cổng thông tin 4 vùng với CSS Grid Areas
     ├── index.html
     ├── README.md
     ├── css/
     │   └── style.css
-    ├── js/
-    │   └── script.js
     └── images/
-        └── hoahong.gif
+        ├── LogoTT.gif
+        ├── Nen_banner.jpg
+        ├── Qcao01.gif
+        └── Qcao02.gif
 ```
 
 ## Hướng dẫn chạy
