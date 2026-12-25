@@ -1,6 +1,6 @@
 ﻿# CSE122 – Thực hành Thiết kế Web (`cse122-2551271172`)
 
-Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex24`.
+Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3, JavaScript thuần và Bootstrap 6 từ `ex01` đến `ex25`.
 
 ## Thông tin sinh viên
 
@@ -107,11 +107,22 @@ cse122-2551271172/
 │       ├── 4-fansipan.jpg
 │       ├── 5-mekong.jpg
 │       └── 6-phong-nha.jpg
-└── ex24/                   # Bài 24 – Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
+├── ex24/                   # Bài 24 – Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
+│   ├── index.html
+│   ├── README.md
+│   └── css/
+│       └── style.css
+└── ex25/                   # Bài 25 – Trang du lịch với Navbar & Grid (Bootstrap 6)
     ├── index.html
     ├── README.md
-    └── css/
-        └── style.css
+    ├── css/
+    │   └── style.css
+    └── images/
+        ├── 1-vinh-ha-long.jpg
+        ├── 3-thac-ban-gioc.jpg
+        ├── 4-fansipan.jpg
+        ├── ex25-desktop.png
+        └── ex25-mobile.png
 ```
 
 ## Hướng dẫn chạy
