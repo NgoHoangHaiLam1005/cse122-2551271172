@@ -1,6 +1,6 @@
 ﻿# CSE122 – Thực hành Thiết kế Web (`cse122-2551271172`)
 
-Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3, JavaScript thuần và Bootstrap 6 từ `ex01` đến `ex29`.
+Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3, JavaScript thuần và Bootstrap 6 từ `ex01` đến `ex30`.
 
 ## Thông tin sinh viên
 
@@ -155,14 +155,22 @@ cse122-2551271172/
         ├── 3-thac-ban-gioc.jpg
         ├── ex28-desktop.png
         └── ex28-mobile.png
-└── ex29/                   # Bài 29 – Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6)
+├── ex29/                   # Bài 29 – Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6)
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── ex29-desktop.png
+│       └── ex29-mobile.png
+└── ex30/                   # Bài 30 – Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6)
     ├── index.html
     ├── README.md
     ├── css/
     │   └── style.css
     └── images/
-        ├── ex29-desktop.png
-        └── ex29-mobile.png
+        ├── ex30-desktop.png
+        └── ex30-mobile.png
 ```
 
 ## Hướng dẫn chạy
