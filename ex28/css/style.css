@@ -1,0 +1,49 @@
+/* Giới hạn độ rộng vùng nội dung chính */
+.container {
+  max-width: 900px;
+}
+
+/* Cố định chiều cao ảnh trong Carousel */
+.carousel-item img {
+  height: 360px;
+  object-fit: cover;
+}
+
+/* Điều chỉnh responsive cho màn hình di động (<= 600px) */
+@media (max-width: 600px) {
+  body {
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
+  }
+
+  .carousel-item img {
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+
+  .carousel-item > div.position-absolute {
+    width: max-content;
+    max-width: calc(100% - 2rem);
+    padding: 0.5rem 0.875rem !important;
+    margin-bottom: 2.5rem !important;
+  }
+
+  .carousel-item > div.position-absolute h5 {
+    font-size: 1rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .carousel-item > div.position-absolute p {
+    font-size: 0.85rem;
+  }
+
+  .nav-pills {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem;
+  }
+
+  .tab-content {
+    padding: 1rem !important;
+  }
+}
