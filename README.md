@@ -1,6 +1,6 @@
 ﻿# CSE122 – Thực hành Thiết kế Web (`cse122-2551271172`)
 
-Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex23`.
+Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3 và JavaScript thuần từ `ex01` đến `ex24`.
 
 ## Thông tin sinh viên
 
@@ -95,18 +95,23 @@ cse122-2551271172/
 │   │   └── style.css
 │   └── js/
 │       └── script.js
-└── ex23/                   # Bài 23 – Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
+├── ex23/                   # Bài 23 – Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       ├── 4-fansipan.jpg
+│       ├── 5-mekong.jpg
+│       └── 6-phong-nha.jpg
+└── ex24/                   # Bài 24 – Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
     ├── index.html
     ├── README.md
-    ├── css/
-    │   └── style.css
-    └── images/
-        ├── 1-vinh-ha-long.jpg
-        ├── 2-son-doong.jpg
-        ├── 3-thac-ban-gioc.jpg
-        ├── 4-fansipan.jpg
-        ├── 5-mekong.jpg
-        └── 6-phong-nha.jpg
+    └── css/
+        └── style.css
 ```
 
 ## Hướng dẫn chạy
