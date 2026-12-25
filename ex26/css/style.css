@@ -1,0 +1,32 @@
+/* Giới hạn chiều rộng tối đa của thẻ biểu mẫu và căn giữa */
+.club-card {
+  max-width: 720px;
+}
+
+/* Điều chỉnh giao diện responsive cho màn hình nhỏ (<= 600px) */
+@media (max-width: 600px) {
+  body {
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+  }
+
+  .club-card .card-header {
+    padding: 0.875rem 1rem;
+    font-size: 1rem !important;
+  }
+
+  .club-card .card-body {
+    padding: 1rem !important;
+  }
+
+  .club-card .text-end {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 0.5rem;
+  }
+
+  .club-card .text-end button {
+    width: 100%;
+    margin-right: 0 !important;
+  }
+}
