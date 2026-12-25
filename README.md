@@ -1,6 +1,6 @@
 ﻿# CSE122 – Thực hành Thiết kế Web (`cse122-2551271172`)
 
-Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3, JavaScript thuần và Bootstrap 6 từ `ex01` đến `ex27`.
+Repository lưu trữ các bài thực hành học phần **CSE122 – Lập trình web**, sử dụng HTML5, CSS3, JavaScript thuần và Bootstrap 6 từ `ex01` đến `ex28`.
 
 ## Thông tin sinh viên
 
@@ -133,17 +133,28 @@ cse122-2551271172/
 │   └── images/
 │       ├── ex26-desktop.png
 │       └── ex26-mobile.png
-└── ex27/                   # Bài 27 – Trang sản phẩm du lịch với Card, Dialog & Accordion (Bootstrap 6)
+├── ex27/                   # Bài 27 – Trang sản phẩm du lịch với Card, Dialog & Accordion (Bootstrap 6)
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 2-son-doong.jpg
+│       ├── 5-mekong.jpg
+│       ├── 6-phong-nha.jpg
+│       ├── ex27-desktop.png
+│       └── ex27-mobile.png
+└── ex28/                   # Bài 28 – Trình chiếu ảnh Carousel & Tabs (Bootstrap 6)
     ├── index.html
     ├── README.md
     ├── css/
     │   └── style.css
     └── images/
+        ├── 1-vinh-ha-long.jpg
         ├── 2-son-doong.jpg
-        ├── 5-mekong.jpg
-        ├── 6-phong-nha.jpg
-        ├── ex27-desktop.png
-        └── ex27-mobile.png
+        ├── 3-thac-ban-gioc.jpg
+        ├── ex28-desktop.png
+        └── ex28-mobile.png
 ```
 
 ## Hướng dẫn chạy
