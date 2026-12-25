@@ -1,0 +1,26 @@
+/* Đồng bộ chiều cao ảnh đầu thẻ trong lưới 3 cột */
+.card-img-top {
+  display: block;
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+}
+
+/* Điều chỉnh responsive cho màn hình di động (<= 600px) */
+@media (max-width: 600px) {
+  body {
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
+  }
+
+  .card-img-top {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+
+  .dialog {
+    width: calc(100% - 2rem);
+    max-width: 100%;
+  }
+}
