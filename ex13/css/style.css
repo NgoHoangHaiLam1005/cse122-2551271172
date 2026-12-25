@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #eef2f6;
+  font-family: "Times New Roman", Georgia, serif;
+  padding: 16px;
+}
+
+.khung-chinh {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  max-width: 100%;
+}
+
+.dong-ho {
+  background-color: #000000;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 10px 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+.dong-ho img {
+  height: 52px;
+  width: auto;
+  display: block;
+}
+
+.chao {
+  background-color: #ffffff;
+  color: #c62828;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 22px;
+  padding: 10px 24px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 600px) {
+  .khung-chinh {
+    width: 100%;
+    gap: 14px;
+  }
+
+  .dong-ho {
+    padding: 8px 10px;
+    gap: 2px;
+    max-width: 100%;
+  }
+
+  .dong-ho img {
+    height: 36px;
+  }
+
+  .chao {
+    font-size: 18px;
+    padding: 10px 18px;
+    width: 100%;
+    max-width: 300px;
+  }
+}
