@@ -1,0 +1,27 @@
+/* Layout sticky footer so short viewports keep footer at the bottom */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Uniform card image height across the 3-column grid */
+.card-img-top {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Responsive adjustments for mobile viewports (~360px - 600px) */
+@media (max-width: 600px) {
+  .card-img-top {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+}
