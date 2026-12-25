@@ -1,0 +1,54 @@
+/* Thanh bên cố định 230px trên desktop */
+.sidebar {
+  width: 230px;
+}
+
+/* Chiều cao thanh tiến độ 6px theo đặc tả Bootstrap 6 */
+.progress {
+  --bs-progress-height: 6px;
+}
+
+/* Tối ưu giao diện đáp ứng trên màn hình nhỏ (<= 600px) */
+@media (max-width: 600px) {
+  .container-fluid > .row {
+    display: block;
+  }
+
+  .sidebar {
+    width: 100%;
+    padding: 1rem !important;
+  }
+
+  .sidebar .nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 0.75rem !important;
+    gap: 0.35rem;
+  }
+
+  .sidebar .nav-link {
+    justify-content: center !important;
+    padding: 0.45rem 0.65rem;
+    font-size: 0.875rem;
+  }
+
+  main.col {
+    padding: 1rem !important;
+    width: 100%;
+  }
+
+  .header-bar {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem !important;
+  }
+
+  .header-bar h3 {
+    font-size: 1.2rem;
+  }
+
+  .list-group-item {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+}
