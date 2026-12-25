@@ -25,6 +25,18 @@ cse122-2551271172/
 ├── ex02/                   # Bài 2 – Hành trình Trung Hoa
 ├── ex03/ – ex11/           # Các bài thực hành HTML5 & CSS3
 ├── ex12/                   # Bài 12 – Lịch bloc tra cứu (JavaScript)
+├── ex13/                   # Bài 13 – Đồng hồ số điện tử thời gian thực (setInterval)
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       ├── 00.gif – 09.gif
+│       ├── haicham.gif
+│       ├── ex13-desktop.png
+│       └── ex13-mobile.png
 ├── ex14/                   # Bài 14 – Kỳ quan thiên nhiên
 ├── ex15/                   # Bài 15 – Máy tính bỏ túi (Calculator)
 │   ├── index.html
